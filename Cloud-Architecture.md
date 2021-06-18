@@ -2,7 +2,7 @@ References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wik
 
 * DNS
 * API Exchange
-** Authorization Service
+* * Authorization Service
 * encrypted credential vault Store
 * Application service
 * User/Group Service

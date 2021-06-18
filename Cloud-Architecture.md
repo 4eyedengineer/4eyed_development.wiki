@@ -1,0 +1,1 @@
+References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wiki/Tech-Stack) can be resolved by the link. 

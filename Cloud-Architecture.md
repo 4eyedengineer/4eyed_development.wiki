@@ -2,6 +2,9 @@ References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wik
 
 * Scalable Network
 * DNS
+* * k8s?
+* Load balancer
+* * k8s?
 * API Exchange
 * * Authorization Service
 * encrypted credential vault Store

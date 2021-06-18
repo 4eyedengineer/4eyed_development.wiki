@@ -1,5 +1,6 @@
 References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wiki/Tech-Stack).
 
+* Scalable Network
 * DNS
 * API Exchange
 * * Authorization Service
@@ -7,3 +8,4 @@ References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wik
 * Application service
 * User/Group Service
 * Authentication Service
+* Data lake

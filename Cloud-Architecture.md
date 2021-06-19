@@ -12,3 +12,7 @@ References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wik
 * User/Group Service
 * Authentication Service
 * Data lake
+ 
+
+Explore:
+* modular storage (allow nodes to provide space for parity)

@@ -2,11 +2,11 @@ References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wik
 
 * Scalable Network
 * DNS
-* * k8s?
+  * k8s?
 * Load balancer
-* * k8s?
+  * k8s?
 * API Exchange
-* * Authorization Service
+  * Authorization Service
 * encrypted credential vault Store
 * Application service
 * User/Group Service
@@ -17,6 +17,6 @@ References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wik
 Explore:
 * modular storage (allow nodes to provide space for parity)
 * system benchmarking
-* * env speed test
+  * env speed test
   * system specs
-* * * system cpu arch
+    * system cpu arch

@@ -18,5 +18,5 @@ Explore:
 * modular storage (allow nodes to provide space for parity)
 * system benchmarking
 * * env speed test
-* * system specs
+  * system specs
 * * * system cpu arch

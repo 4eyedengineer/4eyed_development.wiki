@@ -16,3 +16,7 @@ References to the [tech stack](https://github.com/4eyedengineer/dangus_cloud/wik
 
 Explore:
 * modular storage (allow nodes to provide space for parity)
+* system benchmarking
+* * env speed test
+* * system specs
+* * * system cpu arch
